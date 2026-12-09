@@ -55,7 +55,7 @@ Printed by the reference implementation `alatyr.cpp`:
 
 ## Security targets
 
-The design targets about 2^256 work for pre-image and second pre-image, and about 2^128 for collisions, which is the birthday bound on a 256-bit output. These are targets, not theorems. Shor's algorithm does not apply to hash functions. Only Grover's algorithm applies, and it gives at most a square root speed-up, so a 256-bit output keeps roughly 128 bits of security against a quantum adversary. This is why hash-based signatures built on ALATYR-256 are a sound post-quantum direction.
+The design targets about 2^256 work for pre-image and second pre-image, and about 2^128 for collisions, which is the birthday bound on a 256-bit output. These are targets, not theorems. Shor's algorithm does not apply to hash functions. Only Grover's algorithm applies, and it gives at most a square root speed-up, so a 256-bit output keeps roughly 128 bits of security against a quantum adversary. Whether it could ever serve in hash-based signatures depends entirely on independent review.
 
 ## Review status
 
