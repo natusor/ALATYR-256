@@ -4,7 +4,7 @@ Output size 256 bits. The construction is a sponge over an ARX permutation. Stat
 
 ## Purpose
 
-ALATYR-256 maps an input of any length to a fixed 256-bit digest. It is meant as an independent, conservatively designed alternative to SHA-256 for proof of work, Merkle trees, commitments, integrity checks and hash-based signature schemes. The whole design is public. Security rests on the output size and on the strength of the permutation, never on a secret inside the algorithm.
+ALATYR-256 maps an input of any length to a fixed 256-bit digest. It is an experimental design shared for research and it is not meant to replace SHA-256 or to be used in any live system until it has been properly reviewed. The whole design is public. Security rests on the output size and on the strength of the permutation, never on a secret inside the algorithm.
 
 ## Parameters
 
